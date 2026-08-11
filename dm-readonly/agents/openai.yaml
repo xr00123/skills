@@ -1,0 +1,4 @@
+interface:
+  display_name: "达梦只读查询"
+  short_description: "从项目配置安全连接达梦并读取表结构及少量测试数据"
+  default_prompt: "使用 $dm-readonly 读取当前项目的达梦数据库表结构或少量测试数据。"
